@@ -3,8 +3,8 @@ Análises e Projeto de Sistemas
 # Equipe:
 | Nomes e sobrenomes  |  Funções  |
 | ------------------- | ----------|
-|  Dinaele Araújo | Teste 1|
-|  Ester Carvalho  | Teste 2|
-|  Nina Gabriele   | Teste 3|
-|  Ryan Faustino   | Teste 4|
-|  José Vitor      | Teste 5|
+|  Dinaele Araújo |Coach|
+|  Ester Carvalho  |Redator técnico|
+|  Nina Gabriele   |Analista de teste|
+|  Ryan Faustino   |Desenvolvedor|
+|  José Vitor      |Gerente de projeto|
