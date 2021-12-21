@@ -1,6 +1,6 @@
 # Projeto Pizzaria o Galego
 # Equipe
-| Pessoa  |  Função  |
+| Integrante |  Função  |
 | ------------------- | ------------------- |
 | Ryan Faustino |Desenvolvedor|
 | José Vitor |Gerente de projeto|
