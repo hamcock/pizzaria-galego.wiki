@@ -1,5 +1,4 @@
 # Projeto pizzaria o galego
-### Projeto voltado para as necessidades do usuário e inclusive o galego, para ter uma melhor experiência.
 ## Equipe
 | Primeiro cabeçalho  |  Segundo cabeçalho  |
 | ------------------- | ------------------- |
