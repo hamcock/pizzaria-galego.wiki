@@ -13,6 +13,7 @@
 |Cuja impacto| Perdas de cliente e rendimento de lucro baixo|
 |Uma boa solução seria| Um aplicativo que pudesse gerenciar e visualizar cada etapa|
 ## Instrução de posição do produto
+#### Em relação ao mercado.
 # Visão geral do produto
 ## Perspectiva do produto
 #### O sistema vai ser informativo de acordo com as necessidades e visando melhorar o desempenho para rede pizzaria o galego
