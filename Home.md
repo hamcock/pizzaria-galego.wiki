@@ -1,5 +1,5 @@
 # Projeto pizzaria o galego
-## Equipe
+# Equipe
 | Primeiro cabeçalho  |  Segundo cabeçalho  |
 | ------------------- | ------------------- |
 | Ryan Faustino |Desenvolvedor|
