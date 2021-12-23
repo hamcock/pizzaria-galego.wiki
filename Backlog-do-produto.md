@@ -10,3 +10,4 @@
 | US02 | Eu como cliente gostaria de um sistema de delivery onde poderia acompanhar do meu pedido | X |
 | US03 | Eu como funcionário gostaria de acompanhar minha folha de pagamento com meus ganhos por mês | X |
 | US03 | Eu como funcionário gostaria de acompanhar a disponibilidade de produtos no estoque | X |
+
