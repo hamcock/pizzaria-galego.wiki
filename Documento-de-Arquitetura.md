@@ -5,7 +5,7 @@ Este documento, procura visualizar a anatomia do projeto de pizzaria o galego.
 Este documento visa estruturar o software e abranger assuntos relacionados a visão de casos de uso e lógica (classes).
 # Visão dos casos de uso
 ### Autores:
-* Cliente: Realizar pedidos
+* Clientes: Realizar pedidos
 * Gerente: Gerencia funcionários
 * Funcionários: Anotar os pedidos
 # Visão lógica
