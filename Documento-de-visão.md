@@ -18,7 +18,10 @@
 ## Perspectiva do produto
 #### O sistema vai ser informativo de acordo com as necessidades e visando melhorar o desempenho para rede pizzaria o galego
 # Recursos do produto
+1. Cadastrar produtos
+2. Avaliar produtos
+3. Informações nutricionais
 ## Manter produtos, pizzaria, funcionários, clientes e pedidos
 #### O sistema criado irá manter as respectivas funcionalidades propostos pelos seus terceiros
 # Avaliar produtos
-#### O sistema irá permitir que os mesmo avaliem os produtos conforme a política de negócios
+#### O sistema irá permitir que os clientes avaliem os produtos conforme a política de negócios
