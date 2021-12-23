@@ -1,4 +1,4 @@
-# Projeto Pizzaria o Galego
+# Projeto Pizzaria do Galego
 Software com o objetivo de ajudar o Sr.Galego a administrar sua pizzaria
 # Equipe
 | Integrante | Responsabilidade | 
