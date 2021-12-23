@@ -2,7 +2,7 @@
 ## Propósito
  Dando ênfase às principais partes e solucionar problemas indesejados para terceiros
 ## Escopo
- Finalidade de sanar todas as dificuldades de gerenciamento e controle da pizzaria o galego
+ Finalidade de sanar todas as dificuldades de gerenciamento e controle da pizzaria do galego
 # Posição
 ## Oportunidade
 Seria visar o galego e seus consumidores uma melhor experiência participativa de cada um para a melhora do software.
@@ -16,7 +16,7 @@ Seria visar o galego e seus consumidores uma melhor experiência participativa d
 Em relação ao mercado.
 # Visão geral do produto
 ## Perspectiva do produto
-O sistema vai ser informativo de acordo com as necessidades e visando melhorar o desempenho para rede pizzaria o galego
+O sistema vai ser informativo de acordo com as necessidades e visando melhorar o desempenho para rede pizzaria do galego
 # Recursos do produto
 1. Cadastrar produtos
 2. Avaliar produtos
