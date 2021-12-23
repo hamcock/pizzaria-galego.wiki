@@ -7,7 +7,7 @@
 ## Oportunidade
 Seria visar o galego e seus consumidores uma melhor experiência participativa de cada um para a melhora do software.
 ## Instrução do problema
-| O problema seria | Dificuldade de controle e gerenciamento da pizzaria o galego |
+| O problema seria | Dificuldade de controle e gerenciamento da pizzaria do galego |
 | --- | --- |
 |O que afeta | Galego e seus clientes|
 |Cuja impacto| Perdas de cliente e rendimento de lucro baixo|
