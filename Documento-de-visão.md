@@ -25,5 +25,3 @@ O sistema vai ser informativo de acordo com as necessidades e visando melhorar o
 O sistema criado irá manter as respectivas funcionalidades propostos pelos seus terceiros
 # Avaliar produtos
 O sistema irá permitir que os clientes avaliem os produtos conforme a política de negócios
-# Avaliar entregas 
-O sistema permitirá que os clientes avaliem as entregas de seus respectivos pedidos
