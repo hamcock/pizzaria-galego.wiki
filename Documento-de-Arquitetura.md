@@ -10,3 +10,4 @@ Este documento visa estruturar o software e abranger assuntos relacionados a vis
 * Funcionários: Anotar os pedidos
 # Visão lógica
 ### Classes
+##Link do diagrama: https://drive.google.com/file/d/1Jy2C-4w42nhEengS2ePbMfHu_JY_pTjI/view?usp=drivesdk
