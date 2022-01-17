@@ -25,9 +25,9 @@ O sistema vai ser informativo de acordo com as necessidades e visando melhorar o
 ## Produtos
 - 
 ## Pizzaria
-- 
+- Estabelecimento, normalmente caracterizado como restaurante,cuja especialidade é a venda de Pizzas
 ## Funcionários
-- 
+- Pessoa que desempenha funções no estabelecimento mediante pagamento
 ## Clientes
 -
 ## Pedidos
