@@ -21,7 +21,16 @@ O sistema vai ser informativo de acordo com as necessidades e visando melhorar o
 2. Avaliar produtos
 3. Avaliar entregas
 4. Informações nutricionais
-## Manter produtos, pizzaria, funcionários, clientes e pedidos
-O sistema criado irá manter as respectivas funcionalidades propostos pelos seus terceiros
+
+## Produtos
+- 
+## Pizzaria
+- 
+## Funcionários
+- 
+## Clientes
+-
+## Pedidos
+- 
 # Avaliar produtos
 O sistema irá permitir que os clientes avaliem os produtos conforme a política de negócios
