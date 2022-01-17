@@ -23,14 +23,14 @@ O sistema vai ser informativo de acordo com as necessidades e visando melhorar o
 4. Informações nutricionais
 
 ## Produtos
-- 
+- Item fábricado que tem como objetivo satisfazer os clientes
 ## Pizzaria
 - Estabelecimento, normalmente caracterizado como restaurante,cuja especialidade é a venda de Pizzas
 ## Funcionários
 - Pessoa que desempenha funções no estabelecimento mediante pagamento
 ## Clientes
--
+- Pessoa que tem acesso a um produto ou serviço mediante pagamento
 ## Pedidos
-- 
+- O que será solicitado na pizzaria, normalmente pizza
 # Avaliar produtos
 O sistema irá permitir que os clientes avaliem os produtos conforme a política de negócios
