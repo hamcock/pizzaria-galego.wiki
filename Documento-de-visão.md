@@ -27,8 +27,9 @@ O sistema vai ser informativo de acordo com as necessidades e visando melhorar o
 8. Controle do estoque de produtos
 9. Mostrar gastos de cada pizzaria por filial
 10. Mostrar folha de pagamento de funcionários
-11. Calcular lucro total final
-12. Realizar, por meio de aplicativo, entregas delivery
+11. Calcular lucro total final das filiais
+12. Realizar entregas por meio de aplicativo
+
 
 
 ## Produtos
