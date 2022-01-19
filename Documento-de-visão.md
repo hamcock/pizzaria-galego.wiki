@@ -21,11 +21,20 @@ O sistema vai ser informativo de acordo com as necessidades e visando melhorar o
 2. Avaliar produtos
 3. Avaliar entregas
 4. Informações nutricionais
+5. Criar conta
+6. Analisar cardápio
+7. Fazer pedido
+8. Controle do estoque de produtos
+9. Mostrar gastos de cada pizzaria por filial
+10. Mostrar folha de pagamento de funcionários
+11. Calcular lucro total final
+12. Realizar, por meio de aplicativo, entregas delivery
+
 
 ## Produtos
-- Item fábricado que tem como objetivo satisfazer os clientes
+- Item fabricado que tem como objetivo satisfazer os clientes
 ## Pizzaria
-- Estabelecimento, normalmente caracterizado como restaurante,cuja especialidade é a venda de Pizzas
+- Estabelecimento, normalmente caracterizado como restaurante, cuja especialidade é a venda de Pizzas
 ## Funcionários
 - Pessoa que desempenha funções no estabelecimento mediante pagamento
 ## Clientes
