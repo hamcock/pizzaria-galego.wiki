@@ -8,7 +8,7 @@ Este documento visa estruturar o software e abranger assuntos relacionados a vis
 * Clientes
 * Gerente
 * Funcionários
-* Link do diagrama: https://drive.google.com/file/d/1Wj7JIsNGa24sbSWoHjKpSyi63Wvg-R78/view?usp=sharing
+* Link do diagrama: https://drive.google.com/file/d/1N7t2pdPnMtsSd-dV7MQAn1CJ1L297JDM/view?usp=sharing
 # Visão lógica
 ### Classes
-* Link do diagrama: https://drive.google.com/file/d/1iKpSdbFHiw8ITIiLzR2BqnscnYgR6iYR/view?usp=sharing
+* Link do diagrama: https://drive.google.com/file/d/1S2jqpBt0sdiN6zdpKPbfr_31zA-Cepys/view?usp=sharing
